@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BMITracker</string>
+    <string name="bmi_Tracker">BMI ক্যালকুলেটর</string>
+    <string name="hint_weight">ওজন (কেজি)</string>
+    <string name="hint_height">উচ্চতা (সেন্টিমিটার)</string>
+    <string name="bmi_calculate">BMI নির্ণয় করো</string>
+    <string name="bmi_history">BMI ইতিহাস</string>
+    <string name="no_bmi_history">কোনো ইতিহাস নেই 😔</string>
+    <string name="view_history">ইতিহাস দেখুন</string>
+</resources>
